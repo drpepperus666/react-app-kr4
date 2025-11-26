@@ -1,16 +1,41 @@
-# React + Vite
+# Конвертер валют
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Простое React-приложение для конвертации валют по фиктивным курсам.  
 
-Currently, two official plugins are available:
+![Скриншот приложения](./public/screenshot.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Функционал
 
-## React Compiler
+- Выбор исходной и целевой валюты из списка
+- Ввод суммы для конвертации
+- Автоматический пересчет по заранее заданным фиктивным курсам
+- Адаптивный и минималистичный интерфейс
+- Поддержка дробных значений (до 2 знаков после запятой)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 💾 Фиктивные курсы (относительно USD)
 
-## Expanding the ESLint configuration
+| Валюта | Курс |
+|--------|------|
+| USD    | 1    |
+| EUR    | 0.93 |
+| RUB    | 90   |
+| JPY    | 150  |
+| GBP    | 0.79 |
+| CNY    | 7.2  |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+> Курсы не обновляются в реальном времени.
+
+## 🛠️ Технологии
+
+- React (с хуками: `useState`);
+- JSX;
+- CSS с использованием `backdrop-filter` и полупрозрачных слоев;
+- Минималистичный адаптивный дизайн.
+
+## ▶️ Запуск локально
+
+```bash
+git clone <URL-твоего-репозитория>
+cd react-app-kr4
+npm install
+npm run dev
