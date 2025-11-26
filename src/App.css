@@ -1,0 +1,49 @@
+.App {
+  text-align: center;
+  padding: 30px 20px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.converter h1 {
+  margin: 0 0 24px;
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.input-group,
+.result-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.input-group input,
+.input-group select,
+.result-group select {
+  padding: 8px 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.result-group select:focus {
+  border-color: #888;
+}
+
+.result {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #222;
+}
+
+.equals {
+  font-size: 1.2rem;
+  color: #666;
+}
